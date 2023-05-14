@@ -53,6 +53,5 @@ The Todo App is continuously evolving, and the following features are planned fo
 ## License
 
 The Todo App is open source and released under the [MIT License](https://opensource.org/licenses/MIT).
-About the Developer
 
 The Todo App was developed by Raj (https://github.com/devDabo/todo_app)
